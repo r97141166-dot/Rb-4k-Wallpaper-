@@ -1,0 +1,6 @@
+{
+  "name": "Rb 4k Wallpaper",
+  "description": "A premium catalog of more than 100 unique 4K vertical wallpapers for Home and Lock screens across a diverse range of elegant themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
